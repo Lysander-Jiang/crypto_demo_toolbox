@@ -1,0 +1,32 @@
+=== Caesar ===
+plaintext: Attack at dawn
+shift: 3
+ciphertext: Dwwdfn dw gdzq
+decrypted: Attack at dawn
+
+=== Vigenere ===
+plaintext: ATTACKATDAWN
+key: LEMON
+ciphertext: LXFOPVEFRNHR
+decrypted: ATTACKATDAWN
+
+=== RSA ===
+n: 9173503
+e: 65537
+d: 4922825
+m: 123456
+c: 706117
+decrypted: 123456
+
+=== Hash ===
+message: abc
+sha256: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+hmac: 6e9ef29b75fffc5b7abae527d58fdadb2fe42e7219011976917343065f58ed4a
+
+=== Common modulus attack ===
+recovered: 42
+
+=== Broadcast attack ===
+moduli: [11413, 11021, 13843]
+ciphertexts: [5610, 7962, 4873]
+recovered: 42
